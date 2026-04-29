@@ -1,0 +1,16 @@
+{
+  "universities": [
+    { "name": "FAST NUCES", "city": "Karachi", "ranking": "Top CS", "fee": "~400,000/year", "entryTest": "NAT/FAST Test" },
+    { "name": "IBA Karachi", "city": "Karachi", "ranking": "Top Business", "fee": "~500,000/year", "entryTest": "IBA Test" },
+    { "name": "MUET Jamshoro", "city": "Jamshoro", "ranking": "Top Engineering Sindh", "fee": "~80,000/year", "entryTest": "MUET Entry Test" },
+    { "name": "NED University", "city": "Karachi", "ranking": "Top Engineering", "fee": "~60,000/year", "entryTest": "NED Test" },
+    { "name": "LUMS", "city": "Lahore", "ranking": "Top Overall", "fee": "~1,200,000/year", "entryTest": "LUMS Test/SAT" }
+  ],
+  "freelanceSkills": [
+    { "skill": "Web Development", "platform": "Upwork/Fiverr", "earningPotential": "$15-50/hour" },
+    { "skill": "Graphic Design", "platform": "Fiverr/99designs", "earningPotential": "$10-40/hour" },
+    { "skill": "Content Writing", "platform": "Upwork/ContentPanel", "earningPotential": "$8-25/hour" },
+    { "skill": "Digital Marketing", "platform": "Upwork/Fiverr", "earningPotential": "$12-35/hour" },
+    { "skill": "Mobile App Dev", "platform": "Toptal/Upwork", "earningPotential": "$25-70/hour" }
+  ]
+}
